@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="葛雨晴的个人主页。今天也是美好的一天呢。">
+  <meta name="theme-color" content="#fafbf8">
+  <title>葛雨晴 · 今天也是美好的一天呢</title>
+  <style>
+    :root{color-scheme:light;--paper:#fafbf8;--ink:#303c35;--muted:#70796f;--line:#dfe5da;--green:#43634b;--lavender:#eeeaf5}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:32px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 "Microsoft YaHei","PingFang SC",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #8b77ac;outline-offset:7px}a:hover{color:var(--green)}::selection{background:#dfe7ce}
+    .wrap{width:min(1120px,calc(100% - 96px));margin:auto}header{display:flex;align-items:center;justify-content:space-between;padding:30px 0;border-bottom:1px solid var(--line)}.brand{font-size:18px;font-weight:600;letter-spacing:3px;display:flex;align-items:center;gap:12px}.brand svg{width:26px;height:26px}nav{display:flex;gap:34px;font-size:14px;color:var(--muted)}
+    .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding:90px 0 82px}.eyebrow{font-size:14px;letter-spacing:3px;color:var(--muted);margin:0 0 22px}.hero h1{font-family:"Songti SC","STSong","SimSun",serif;font-weight:400;font-size:clamp(46px,5.5vw,72px);line-height:1.3;letter-spacing:3px;margin:0 0 25px}.hero h1 span{display:block;color:var(--green)}.intro{font-size:19px;letter-spacing:1px;margin:0 0 34px}.button{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:white;border-radius:100px;padding:11px 26px;font-size:14px;transition:background .2s}.button:hover{background:#304b37;color:white}.hero-art{position:relative;background:#edf1e8;border-radius:48% 48% 12px 12px;overflow:hidden;aspect-ratio:1/1.08}.hero-art svg{display:block;width:100%;height:100%}.art-caption{position:absolute;bottom:26px;left:0;right:0;text-align:center;letter-spacing:3px;font-size:13px;color:#425b42}.hero-note{display:flex;gap:10px;align-items:center;font-size:13px;color:var(--muted);margin-top:26px}.hero-note:before{content:"";width:24px;height:1px;background:#99a78c}
+    section{border-top:1px solid var(--line);padding:62px 0}.section-heading{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:32px}h2{font-size:26px;font-weight:500;letter-spacing:2px;margin:0}.section-label{color:var(--muted);font-size:13px;letter-spacing:2px}.about{display:grid;grid-template-columns:1fr 1.8fr;gap:50px}.about p{font-size:18px;line-height:2;margin:0;max-width:620px}.small-flower{color:#748768;margin-top:28px;width:45px;height:45px}.collection{display:grid;grid-template-columns:1fr 1fr;gap:24px}.collection article{min-height:220px;padding:32px;border-radius:6px;background:#edf1e8;position:relative}.collection article:nth-child(2){background:var(--lavender)}.collection h3{font-size:21px;font-weight:500;margin:16px 0 10px}.collection p{color:#636d62;margin:0;max-width:330px}.tag{font-size:13px;letter-spacing:1px;color:#64735f}.icon{height:35px;width:35px;stroke:currentColor;fill:none;stroke-width:1.3;color:#657760}.collection article:nth-child(2) .icon{color:#847494}.contact{display:flex;justify-content:space-between;align-items:center;gap:32px}.contact h2{margin-bottom:12px}.contact p{color:var(--muted);margin:0}.contact-note{font-size:14px;background:#eff2eb;border-radius:100px;padding:10px 22px;white-space:nowrap}footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;padding:26px 0 34px;color:var(--muted);font-size:13px;gap:20px}
+    @media(max-width:760px){.wrap{width:calc(100% - 40px)}header{padding:22px 0}.brand{font-size:16px;letter-spacing:1px}nav{gap:19px;font-size:14px}.hero{grid-template-columns:1fr;gap:42px;padding:56px 0}.hero h1{font-size:52px}.hero-art{max-width:440px;width:100%;justify-self:center;aspect-ratio:1/1}.eyebrow{margin-bottom:18px}.intro{font-size:17px}.about{grid-template-columns:1fr;gap:24px}.small-flower{display:none}section{padding:42px 0}.section-heading{margin-bottom:24px}.collection{grid-template-columns:1fr;gap:16px}.collection article{min-height:195px;padding:27px}.contact{align-items:flex-start;flex-direction:column;gap:22px}.section-label{font-size:12px}footer{flex-direction:column;gap:5px}h2{font-size:24px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#home" aria-label="葛雨晴，返回首页"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 27V14M16 21C8 21 5 16 6 11c7 0 10 4 10 10ZM16 17c0-7 4-11 10-11 1 7-3 11-10 11Z" stroke="#64815c" stroke-width="1.6" stroke-linejoin="round"/></svg>葛雨晴</a>
+      <nav aria-label="主导航"><a href="#about">关于</a><a href="#collection">小小收藏</a><a href="#contact">联系</a></nav>
+    </header>
+    <main id="home">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">欢迎来到我的小小世界</p>
+          <h1>你好，<br>我是<span>葛雨晴。</span></h1>
+          <p class="intro">今天也是美好的一天呢</p>
+          <a class="button" href="#about">认识一下</a>
+          <p class="hero-note">留一点空间，给生活里的美好</p>
+        </div>
+        <div class="hero-art" role="img" aria-label="原创插画：暖阳下的绿色山丘，两朵舒展的小花">
+          <svg viewBox="0 0 460 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#edf1e8"/><stop offset="1" stop-color="#e5ebde"/></linearGradient></defs>
+            <rect width="460" height="500" fill="url(#sky)"/>
+            <circle cx="327" cy="127" r="49" fill="#f4daa0"/>
+            <path d="M-45 350Q110 205 297 357T510 320V510H-45Z" fill="#cbd7bb"/>
+            <path d="M-40 410Q150 295 323 382T510 360V510H-40Z" fill="#b1c39e"/>
+            <path d="M-20 460Q152 368 298 432T500 415V510H-20Z" fill="#97b087"/>
+            <g stroke="#526f4c" stroke-width="3" fill="none" stroke-linecap="round"><path d="M180 422Q190 340 163 250M267 429Q253 362 285 311"/><path d="M183 374Q141 370 140 338Q179 338 183 374ZM179 345Q209 333 215 309Q182 311 179 345ZM267 390Q299 380 306 357Q274 359 267 390Z" fill="#7d996c"/></g>
+            <g fill="#fbfaf3" transform="translate(161 238)"><ellipse cy="-23" rx="14" ry="25"/><ellipse cy="-23" rx="14" ry="25" transform="rotate(60)"/><ellipse cy="-23" rx="14" ry="25" transform="rotate(120)"/><ellipse cy="-23" rx="14" ry="25" transform="rotate(180)"/><ellipse cy="-23" rx="14" ry="25" transform="rotate(240)"/><ellipse cy="-23" rx="14" ry="25" transform="rotate(300)"/><circle r="14" fill="#eac77e"/></g>
+            <g fill="#e2d9ed" transform="translate(289 299)"><ellipse cy="-16" rx="10" ry="18"/><ellipse cy="-16" rx="10" ry="18" transform="rotate(72)"/><ellipse cy="-16" rx="10" ry="18" transform="rotate(144)"/><ellipse cy="-16" rx="10" ry="18" transform="rotate(216)"/><ellipse cy="-16" rx="10" ry="18" transform="rotate(288)"/><circle r="10" fill="#f7e4b6"/></g>
+            <path d="M78 136q10-10 20 0m0 0q10-10 20 0" fill="none" stroke="#95a28d" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="art-caption">把平常的日子，过成喜欢的样子</span>
+        </div>
+      </div>
+      <section class="about" id="about">
+        <div><h2>关于我</h2><svg class="small-flower" viewBox="0 0 50 50" fill="none" aria-hidden="true"><path d="M25 4v42M4 25h42M10 10l30 30M10 40l30-30" stroke="currentColor" stroke-width="2"/><circle cx="25" cy="25" r="7" fill="#fafbf8" stroke="currentColor" stroke-width="2"/></svg></div>
+        <div><p>我是葛雨晴，欢迎你来这里坐坐。</p><p>这是我在互联网上的一小片天地。想说的话、想分享的作品，还有值得记住的瞬间，都会在这里慢慢生长。</p></div>
+      </section>
+      <section id="collection">
+        <div class="section-heading"><h2>小小收藏</h2><span class="section-label">慢慢积累，慢慢分享</span></div>
+        <div class="collection">
+          <article><svg class="icon" viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="7" width="28" height="26" rx="2"/><circle cx="15" cy="15" r="3"/><path d="m7 29 9-9 6 6 5-5 7 8"/></svg><h3>作品与尝试</h3><p>给想法一个落地的地方。我的作品正在整理中，期待在这里与你分享。</p></article>
+          <article><svg class="icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 11c-5-4-11-4-15-2v23c5-2 10-2 15 2 5-4 10-4 15-2V9c-4-2-10-2-15 2Zm0 0v23"/><path d="M10 15h5m-5 6h5m10-6h5m-5 6h5"/></svg><h3>日常与片刻</h3><p>一些生活里的小发现，一些不想忘记的瞬间。故事还在慢慢写。</p></article>
+        </div>
+      </section>
+      <section id="contact" class="contact"><div><h2>很高兴，在这里遇见你。</h2><p>下次再来，或许就有新的故事了。</p></div><span class="contact-note">联系方式稍后补充</span></section>
+    </main>
+    <footer><span>© 2026 葛雨晴</span><span>今天也是美好的一天呢</span></footer>
+  </div>
+</body>
+</html>
